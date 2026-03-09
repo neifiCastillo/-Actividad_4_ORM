@@ -47,7 +47,7 @@ namespace PracticaWinFormsTienda
             services.AddScoped<IClienteService, ClienteService>();
             services.AddScoped<IProveedorService, ProveedorService>();
 
-            // forms
+            // form
             services.AddTransient<FrmMain>();
             services.AddTransient<FrmCategorias>();
             services.AddTransient<FrmProductos>();
